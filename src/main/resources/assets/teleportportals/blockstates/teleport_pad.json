@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "teleportportals:block/teleport_pad" }
+  }
+}

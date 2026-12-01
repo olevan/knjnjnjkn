@@ -1,0 +1,21 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "pad": "teleportportals:block/teleport_pad",
+    "particle": "teleportportals:block/teleport_pad"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 0],
+      "to": [16, 2, 16],
+      "faces": {
+        "down":  { "uv": [0, 0, 16, 16], "texture": "#pad" },
+        "up":    { "uv": [0, 0, 16, 16], "texture": "#pad" },
+        "north": { "uv": [0, 14, 16, 16], "texture": "#pad" },
+        "south": { "uv": [0, 14, 16, 16], "texture": "#pad" },
+        "west":  { "uv": [0, 14, 16, 16], "texture": "#pad" },
+        "east":  { "uv": [0, 14, 16, 16], "texture": "#pad" }
+      }
+    }
+  ]
+}

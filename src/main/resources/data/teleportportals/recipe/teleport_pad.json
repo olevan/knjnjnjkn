@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["OEO", "ODO", "OEO"],
+  "key": {
+    "O": "minecraft:obsidian",
+    "E": "minecraft:ender_pearl",
+    "D": "minecraft:diamond"
+  },
+  "result": { "id": "teleportportals:teleport_pad", "count": 2 }
+}
